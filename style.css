@@ -6,7 +6,7 @@
 }
 
 body {
-    background: linear-gradient(135deg, #667eea, #764ba2);
+    background: linear-gradient(135deg, #43cea2, #185a9d);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -15,39 +15,48 @@ body {
 
 .todo-container {
     background: white;
-    width: 350px;
+    width: 420px;
     padding: 25px;
-    border-radius: 12px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
 }
 
 .todo-container h1 {
     text-align: center;
     margin-bottom: 20px;
+    color: #185a9d;
 }
 
 .input-section {
     display: flex;
-    gap: 10px;
+    gap: 8px;
+    flex-wrap: wrap;
 }
 
-.input-section input {
-    flex: 1;
+.input-section input,
+.input-section button {
     padding: 10px;
     border-radius: 6px;
     border: 1px solid #ccc;
 }
 
+#taskInput {
+    flex: 2;
+}
+
+#dateInput {
+    flex: 1;
+}
+
 .input-section button {
-    padding: 10px 15px;
-    border: none;
-    background: #667eea;
+    background: #43cea2;
     color: white;
-    border-radius: 6px;
+    border: none;
     cursor: pointer;
 }
 
 .input-section button:hover {
-    background: #5a67d8;
+    background: #36b18b;
 }
 
 ul {
@@ -56,7 +65,7 @@ ul {
 }
 
 li {
-    background: #f1f1f1;
+    background: #f1fdfb;
     padding: 10px;
     margin-bottom: 10px;
     border-radius: 6px;
@@ -65,16 +74,41 @@ li {
     align-items: center;
 }
 
-li.completed span {
+.task-info {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.task-date {
+    font-size: 12px;
+    color: #555;
+}
+
+li.completed .task-text {
     text-decoration: line-through;
     color: gray;
 }
 
 li button {
     border: none;
-    background: red;
+    background: #e63946;
     color: white;
     padding: 5px 8px;
     border-radius: 4px;
     cursor: pointer;
 }
+
+.history-title {
+    margin-top: 25px;
+    font-size: 16px;
+    color: #555;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+
+#historyList li {
+    background: #f8f8f8;
+    color: #888;
+}
+
